@@ -1,0 +1,936 @@
+{
+ "knowledge.txt#0": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.41,
+  "overlaps": [
+   "KN-000000",
+   "KN-000018",
+   "KN-000036",
+   "KN-000075"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "knowledge.txt#1": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "KN-000217",
+   "KN-000246",
+   "KN-000306"
+  ],
+  "coverage": 0.69
+ },
+ "knowledge.txt#2": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "KN-000348"
+  ],
+  "coverage": 0.86
+ },
+ "新建 文本文档.txt#0": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.46,
+  "overlaps": [
+   "WG-000001",
+   "WG-000089"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#1": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.36,
+  "overlaps": [
+   "WG-000089",
+   "WG-000217",
+   "WG-000255",
+   "WG-000284"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#2": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-000284"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#3": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-000284"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#4": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-000725",
+   "WG-000748",
+   "WG-000819"
+  ],
+  "coverage": 0.53
+ },
+ "新建 文本文档.txt#5": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.16,
+  "overlaps": [
+   "WG-000827",
+   "WG-000958",
+   "WG-000989"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#6": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.37,
+  "overlaps": [
+   "WG-000989",
+   "WG-001096",
+   "WG-001159",
+   "WG-001166"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#7": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-001166",
+   "WG-001316"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#8": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.1,
+  "overlaps": [
+   "WG-001316",
+   "WG-001444",
+   "WG-001463"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#9": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.05,
+  "overlaps": [
+   "WG-001463",
+   "WG-001615",
+   "WG-001625"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#10": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-001625",
+   "WG-001870"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#11": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-001870"
+  ],
+  "coverage": 0.97
+ },
+ "新建 文本文档.txt#12": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-002050"
+  ],
+  "coverage": 0.76
+ },
+ "新建 文本文档.txt#13": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.22,
+  "overlaps": [
+   "WG-002188",
+   "WG-002287",
+   "WG-002329"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#14": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-002429"
+  ],
+  "coverage": 0.81
+ },
+ "新建 文本文档.txt#15": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-002574"
+  ],
+  "coverage": 0.88
+ },
+ "新建 文本文档.txt#16": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-002574",
+   "WG-002740"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#17": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-002740",
+   "WG-003065"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#18": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.37,
+  "overlaps": [
+   "WG-003065",
+   "WG-003135"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#19": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-003135",
+   "WG-003355"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#20": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-003355"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#21": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-003355",
+   "WG-003649"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#22": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-003649",
+   "WG-003920"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#23": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-003649",
+   "WG-003920"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#24": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-003920",
+   "WG-004237"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#25": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-004237",
+   "WG-004420"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#26": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-004420",
+   "WG-004504",
+   "WG-004536",
+   "WG-004560"
+  ],
+  "coverage": 0.83
+ },
+ "新建 文本文档.txt#27": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-004579",
+   "WG-004705"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#28": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-004797",
+   "WG-004915"
+  ],
+  "coverage": 0.89
+ },
+ "新建 文本文档.txt#29": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.23,
+  "overlaps": [
+   "WG-004915",
+   "WG-004957",
+   "WG-004998"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#30": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-004998"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#31": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-004998",
+   "WG-005324"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#32": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-005324",
+   "WG-005517"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#33": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-005517"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#34": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-005517",
+   "WG-005979"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#35": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-005517",
+   "WG-005979"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#36": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.11,
+  "overlaps": [
+   "WG-005979",
+   "WG-006303"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#37": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-006303",
+   "WG-006322"
+  ],
+  "coverage": 0.74
+ },
+ "新建 文本文档.txt#38": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-006439",
+   "WG-006544"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#39": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-006695",
+   "WG-006759",
+   "WG-006761",
+   "WG-006774",
+   "WG-006778",
+   "WG-006785",
+   "WG-006795",
+   "WG-006807",
+   "WG-006816"
+  ],
+  "coverage": 0.68
+ },
+ "新建 文本文档.txt#40": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-006807",
+   "WG-006816",
+   "WG-006827",
+   "WG-006852",
+   "WG-006893"
+  ],
+  "coverage": 1.02
+ },
+ "新建 文本文档.txt#41": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-006893"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#42": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.23,
+  "overlaps": [
+   "WG-004915",
+   "WG-004957",
+   "WG-004998"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#43": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-007201"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#44": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-004998",
+   "WG-005324"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#45": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-007525",
+   "WG-007713"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#46": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-007713"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#47": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-005517",
+   "WG-005979"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#48": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-005979"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#49": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.18,
+  "overlaps": [
+   "WG-008164",
+   "WG-008502"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#50": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-008502",
+   "WG-008531",
+   "WG-008566",
+   "WG-008594",
+   "WG-008679"
+  ],
+  "coverage": 0.98
+ },
+ "新建 文本文档.txt#51": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-008679",
+   "WG-008688",
+   "WG-008753",
+   "WG-008770",
+   "WG-008790",
+   "WG-008835"
+  ],
+  "coverage": 0.99
+ },
+ "新建 文本文档.txt#52": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-008869"
+  ],
+  "coverage": 0.6
+ },
+ "新建 文本文档.txt#53": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.36,
+  "overlaps": [
+   "WG-008981",
+   "WG-009043",
+   "WG-009100"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#54": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-009100",
+   "WG-009274"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#55": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.41,
+  "overlaps": [
+   "WG-009274",
+   "WG-009409",
+   "WG-009477"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#56": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.4,
+  "overlaps": [
+   "WG-009477",
+   "WG-009611",
+   "WG-009634",
+   "WG-009678"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#57": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.34,
+  "overlaps": [
+   "WG-009678",
+   "WG-009730",
+   "WG-009790"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#58": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.07,
+  "overlaps": [
+   "WG-009790",
+   "WG-009937",
+   "WG-009951"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#59": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.4,
+  "overlaps": [
+   "WG-009951",
+   "WG-010157",
+   "WG-010217"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#60": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-010217"
+  ],
+  "coverage": 0.6
+ },
+ "新建 文本文档.txt#61": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-010312",
+   "WG-010526"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#62": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-010526",
+   "WG-010573"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#63": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-010573"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#64": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-010573"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#65": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.31,
+  "overlaps": [
+   "WG-010573",
+   "WG-011144",
+   "WG-011190"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#66": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.49,
+  "overlaps": [
+   "WG-011190",
+   "WG-011299",
+   "WG-011391"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#67": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-011391",
+   "WG-011459",
+   "WG-011489",
+   "WG-011550",
+   "WG-011572"
+  ],
+  "coverage": 1.05
+ },
+ "新建 文本文档.txt#68": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.11,
+  "overlaps": [
+   "WG-011550",
+   "WG-011572",
+   "WG-011593"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#69": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-011593"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#70": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.31,
+  "overlaps": [
+   "WG-011593",
+   "WG-011935",
+   "WG-011985"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#71": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-011985",
+   "WG-012235"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#72": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-012235",
+   "WG-012347"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#73": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-012347",
+   "WG-012594"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#74": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-012594",
+   "WG-012675"
+  ],
+  "coverage": 0.59
+ },
+ "新建 文本文档.txt#75": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-012708"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#76": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-012708"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#77": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-012708"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#78": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-012708"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#79": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.22,
+  "overlaps": [
+   "WG-012708",
+   "WG-013570",
+   "WG-013582",
+   "WG-013612"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#80": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-013612",
+   "WG-013669",
+   "WG-013714",
+   "WG-013726"
+  ],
+  "coverage": 0.93
+ },
+ "新建 文本文档.txt#81": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-013787",
+   "WG-013834",
+   "WG-013857",
+   "WG-013885"
+  ],
+  "coverage": 0.91
+ },
+ "新建 文本文档.txt#82": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.47,
+  "overlaps": [
+   "WG-013885",
+   "WG-013966",
+   "WG-013984",
+   "WG-014053"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#83": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-014053"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#84": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-004957",
+   "WG-004998"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#85": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-007201",
+   "WG-007525"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#86": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-014610",
+   "WG-014784"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#87": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.36,
+  "overlaps": [
+   "WG-014784",
+   "WG-014913",
+   "WG-014948",
+   "WG-014961",
+   "WG-014981"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ },
+ "新建 文本文档.txt#88": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-014961",
+   "WG-014981",
+   "WG-014997",
+   "WG-015026",
+   "WG-015053",
+   "WG-015074",
+   "WG-015106"
+  ],
+  "coverage": 0.92
+ },
+ "新建 文本文档.txt#89": {
+  "status": "covered_at_least_half",
+  "evidence": [
+   "WG-015138",
+   "WG-015214"
+  ],
+  "coverage": 0.63
+ },
+ "新建 文本文档.txt#90": {
+  "status": "pending",
+  "evidence": [],
+  "coverage": 0.0,
+  "overlaps": [
+   "WG-015263"
+  ],
+  "reason": "跨越证据边界，无法可靠归属"
+ }
+}

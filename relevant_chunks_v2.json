@@ -1,0 +1,875 @@
+{
+  "labels_version": "v2.1",
+  "created_at": "2026-11-16",
+  "method": "内容级人工标注：逐题阅读知识库片段全文判断其能否回答该题，不参考检索排名；reviewed_chunks 记录每题人工实际看过的全部片段（覆盖两种检索方法的并集 Top-5 及全部 level=2 片段）。",
+  "level_definition": {
+    "0": "不相关：不含回答该问题所需的信息",
+    "1": "部分相关：只含答案的一小部分，或相关内容仅为与更高等级片段重合的 overlap 部分",
+    "2": "直接支撑：包含该回答要点的关键信息或至少一个完整可用的信息段（A 口径：不要求一段覆盖要点的全部内容）"
+  },
+  "index_rule": "chunk_index 从 0 开始，与 vector_metadata.json / build_vector_index.py 一致（0 起）。",
+  "uncertain_items": [
+    {
+      "id": "Q02/I1",
+      "chunk": "新建 文本文档.txt#3",
+      "issue": "第三阶段到第七阶段的名称主要在 #3，而 #2 只覆盖②③④；两条都在同一表格被切开。若只允许一个 level=2，则取决于是否要求回答‘7 个阶段’全部列出。",
+      "current_decision": "已按 A 口径升为 level=2（2026-11-16 第二轮裁决）",
+      "how_to_change": "若认为 #3 单独即可直接回答，把 Q02/I1 中 #3 改成 level=2 即可。",
+      "status": "resolved"
+    },
+    {
+      "id": "Q05/I2",
+      "chunk": "新建 文本文档.txt#14",
+      "issue": "『展示项目应包含哪些功能』被作为现有流程的第二个意图，属于间接相关，是否计入存在主观性。",
+      "current_decision": "保持 #14 为 L1，已移入 pending_review，不计入得分（2026-11-16 第二轮裁决）",
+      "how_to_change": "若认为不应计入，删除 Q05 的 I2 意图。",
+      "status": "resolved"
+    },
+    {
+      "id": "Q03/I1",
+      "chunk": "新建 文本文档.txt#5",
+      "issue": "Python 知识清单被 overlap 切成 #4（变量、循环、函数开头）与 #5（列表、模块、异常等）。只要求两片中的一片是否足够，属于口径问题。",
+      "current_decision": "已按 A 口径确认：#4 与 #5 都是 L2，各自包含清单的关键部分（两者是互补清单，不是重复内容；相邻且共享 30 字 overlap）",
+      "how_to_change": "若认为 #4 只是开头、不足以回答，把 #4 改为 level=1。",
+      "status": "resolved"
+    }
+  ],
+  "questions": {
+    "Q01": {
+      "id": "Q01",
+      "question": "RAG 的基本思路是什么？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "RAG 的定义：先检索相关文档内容，再交给大模型结合检索结果生成回答",
+          "reviewed_chunks": [
+            "knowledge.txt#1",
+            "knowledge.txt#2",
+            "knowledge.txt#0",
+            "新建 文本文档.txt#9",
+            "新建 文本文档.txt#11",
+            "新建 文本文档.txt#76",
+            "新建 文本文档.txt#77"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "knowledge.txt#1",
+              "filename": "knowledge.txt",
+              "chunk_index": 1,
+              "level": 2,
+              "text_sha1": "060366709a30",
+              "note": "原文直接写明『RAG 的基本思路是：先从外部文档中检索……再将这些内容提供给大语言模型』，可完整回答"
+            },
+            {
+              "chunk_id": "knowledge.txt#2",
+              "filename": "knowledge.txt",
+              "chunk_index": 2,
+              "level": 1,
+              "text_sha1": "47ad4b86b7bd",
+              "note": "与 knowledge.txt#1 重合的 30 字 overlap（RAG 的基本思路是……结合检索结果生成回答），按 A 口径属于同一内容的重复，不是独立内容"
+            },
+            {
+              "chunk_id": "knowledge.txt#0",
+              "filename": "knowledge.txt",
+              "chunk_index": 0,
+              "level": 0,
+              "note": "讲已完成功能和 Pydantic 校验，没有 RAG 定义",
+              "text_sha1": "ce5d4ba799b1"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#9",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 9,
+              "level": 1,
+              "text_sha1": "66bd0c0ddf21",
+              "note": "只出现『读取知识库→文本切分→检索相关片段→交给大模型→生成回答』流程图，未展开 RAG 定义"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#11",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 11,
+              "level": 1,
+              "text_sha1": "e8229d01c089",
+              "note": "只列出面试问题『RAG 和直接把问题发给大模型有什么区别』，没有答案"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#76",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 76,
+              "level": 1,
+              "text_sha1": "f9b41c4d320e",
+              "note": "实践记录，只说明检索函数返回了什么，没有解释 RAG 思路"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#77",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 77,
+              "level": 1,
+              "text_sha1": "b2de67e22188",
+              "note": "日志里包含 knowledge.txt#1 的原文片段（含『RAG 的基本思路是』），可据此回答"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "knowledge.txt#1",
+          "knowledge.txt#2"
+        ]
+      ],
+      "overlap_reason": "knowledge.txt#2 开头 30 字就是 #1 结尾的 overlap，相关证据完全来自重合部分",
+      "intent_check": "单个定义问题，一个要点"
+    },
+    "Q02": {
+      "id": "Q02",
+      "question": "目前从零准备 AI 应用开发实习，整体需要经历哪些阶段？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "总路线图：从零到拿到实习整体分为 7 个阶段及阶段名称",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#1",
+            "新建 文本文档.txt#2",
+            "新建 文本文档.txt#3",
+            "新建 文本文档.txt#0",
+            "新建 文本文档.txt#4"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#1",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 1,
+              "level": 2,
+              "text_sha1": "8bb2572e11e5",
+              "note": "写明『一、总路线图』『整体分为 7 个阶段』，并给出阶段①Python 基础补齐"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#2",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 2,
+              "level": 2,
+              "text_sha1": "b282dfa7d44b",
+              "note": "路线图表的后半部分：阶段②API 与 Web 后端 ③RAG 项目完善 ④数据库与工程化"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#3",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 3,
+              "level": 2,
+              "text_sha1": "70fc836fa40b",
+              "note": "第⑤⑥⑦阶段（项目升级与展示、实习求职准备、面试查漏补缺）。按 A 口径，本段包含路线的关键剩余部分，单独即可直接支撑回答，故为 L2"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#0",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 0,
+              "level": 1,
+              "text_sha1": "0c3e9d596c83",
+              "note": "只提出问题并说明现状（已跑通 API/FastAPI/RAG 原型），部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#4",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 4,
+              "level": 1,
+              "text_sha1": "a59a291ff989",
+              "note": "『二、每个阶段具体要做什么』开头，只提到阶段一，部分相关"
+            }
+          ]
+        },
+        {
+          "intent_id": "I2",
+          "description": "时间安排（实习目标时间 + 按周的时间表）",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#16",
+            "新建 文本文档.txt#17",
+            "新建 文本文档.txt#18",
+            "新建 文本文档.txt#24",
+            "新建 文本文档.txt#25"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#16",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 16,
+              "level": 2,
+              "text_sha1": "4d2b8c19b82e",
+              "note": "写明『尽量在 2027 年 1 月之前争取实习机会』，并开始时间阶段安排表"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#17",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 17,
+              "level": 2,
+              "text_sha1": "99e34eb06071",
+              "note": "给出『接下来 2—4 周 / 4—6 周 / 之后持续进行』的时间安排"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#18",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 18,
+              "level": 1,
+              "text_sha1": "0fbf1e03a92b",
+              "note": "只说明岗位数量会变化，须尽早看招聘信息，部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#24",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 24,
+              "level": 1,
+              "text_sha1": "48977ca1c325",
+              "note": "提醒只看课程、不产出项目等常见错误，与阶段安排有关但不直接回答"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#25",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 25,
+              "level": 1,
+              "text_sha1": "cfbae7085cb3",
+              "note": "给出三个并行主线（项目开发/基础学习/实习准备），部分相关"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#2",
+          "新建 文本文档.txt#3"
+        ]
+      ],
+      "pending_review": [
+        {
+          "chunk_id": "新建 文本文档.txt#23",
+          "filename": "新建 文本文档.txt",
+          "chunk_index": 23,
+          "level": 1,
+          "text_sha1": "aa6501d7cdb3",
+          "note": "Q02 时间安排的“现状评估表”部分。它紧挨着相关片段 #24，但内容和问题无关——相邻不等于可合并，所以不放进任何重叠组",
+          "decision": "按 A 口径不计入得分：该片段的相关内容只是与主片段重合的 overlap 部分，不是独立的新内容"
+        }
+      ]
+    },
+    "Q03": {
+      "id": "Q03",
+      "question": "学习 Python 基础时，需要掌握哪些核心知识？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "Python 基础清单（变量/循环/数据结构/函数/模块/异常等）",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#4",
+            "新建 文本文档.txt#5",
+            "新建 文本文档.txt#6",
+            "新建 文本文档.txt#7",
+            "新建 文本文档.txt#1",
+            "knowledge.txt#1"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#4",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 4,
+              "level": 2,
+              "text_sha1": "a59a291ff989",
+              "note": "『阶段一：补齐 Python 基础』开头，给出变量、字符串、布尔值、if/for/while、列表/字典/集合、函数"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#5",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 5,
+              "level": 2,
+              "text_sha1": "d625de50dd3a",
+              "note": "清单主体：函数、模块导入、异常处理、JSON、面向对象、pip 与虚拟环境"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#6",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 6,
+              "level": 1,
+              "text_sha1": "352f99ded071",
+              "note": "『怎样算完成』即能力验收标准，部分相关（不是知识清单）"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#7",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 7,
+              "level": 1,
+              "text_sha1": "0234aa334f1a",
+              "note": "已进入『阶段二：API 和后端开发』，顺带出现 HTTP/JSON，只部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#1",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 1,
+              "level": 0,
+              "text_sha1": "8bb2572e11e5",
+              "note": "讲总体规划，只提到 Python 一词"
+            },
+            {
+              "chunk_id": "knowledge.txt#1",
+              "filename": "knowledge.txt",
+              "chunk_index": 1,
+              "level": 0,
+              "text_sha1": "060366709a30",
+              "note": "说明项目正在学习 Python/FastAPI，不是知识点清单"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#4",
+          "新建 文本文档.txt#5"
+        ]
+      ],
+      "overlap_reason": "同一清单被切断：#5 开头 30 字（模块导入、文件读取、异常处理）在 #4 结尾已出现；两者是互补的清单，但相邻且共享重复内容"
+    },
+    "Q04": {
+      "id": "Q04",
+      "question": "开发 FastAPI 后端服务，需要掌握哪些 HTTP 和接口相关知识？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "阶段二清单：HTTP 请求响应、JSON、路由、参数校验、状态码、FastAPI/Pydantic、异常与超时、日志、接口测试",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#6",
+            "新建 文本文档.txt#7",
+            "新建 文本文档.txt#8",
+            "新建 文本文档.txt#2",
+            "新建 文本文档.txt#9",
+            "knowledge.txt#1"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#6",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 6,
+              "level": 2,
+              "text_sha1": "352f99ded071",
+              "note": "『需要掌握：HTTP 请求和响应、GET/POST、JSON、API 路由、参数校验』清单开头"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#7",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 7,
+              "level": 2,
+              "text_sha1": "0234aa334f1a",
+              "note": "清单主体：状态码、FastAPI 与 Pydantic、异常/超时、环境变量、日志、接口测试、验收标准"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#8",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 8,
+              "level": 1,
+              "text_sha1": "a093d53a2d4b",
+              "note": "只讲验收标准（/health、/chat、/rag、/documents 等接口）和 Swagger 测试，部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#2",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 2,
+              "level": 1,
+              "text_sha1": "b282dfa7d44b",
+              "note": "路线图里一行『API 与 Web 后端：HTTP、JSON、REST API、FastAPI…』，只是摘要"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#9",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 9,
+              "level": 0,
+              "text_sha1": "66bd0c0ddf21",
+              "note": "已进入 RAG 项目阶段的检索流程说明"
+            },
+            {
+              "chunk_id": "knowledge.txt#1",
+              "filename": "knowledge.txt",
+              "chunk_index": 1,
+              "level": 0,
+              "text_sha1": "060366709a30",
+              "note": "只提到项目在学 FastAPI"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#6",
+          "新建 文本文档.txt#7"
+        ]
+      ],
+      "overlap_reason": "同一清单被切断：#7 开头 30 字（请求方法、JSON 结构、API 路由、参数校验）在 #6 结尾已出现；两者是互补的清单，相邻且共享重复内容"
+    },
+    "Q05": {
+      "id": "Q05",
+      "question": "当前 RAG 项目的基础流程是什么？现有检索方式有什么不足？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "现有基础流程以及现有字符匹配检索的不足",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#8",
+            "新建 文本文档.txt#9",
+            "新建 文本文档.txt#11",
+            "新建 文本文档.txt#21",
+            "新建 文本文档.txt#23"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#8",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 8,
+              "level": 2,
+              "text_sha1": "a093d53a2d4b",
+              "note": "『你已经完成了一个最简版 RAG 流程：读取知识库→文本切分→检索相关片段→将片段交给大模型→生成回答』"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#9",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 9,
+              "level": 2,
+              "text_sha1": "66bd0c0ddf21",
+              "note": "『目前的检索方式比较粗糙，主要依赖字符匹配。它可以证明流程跑通，却还不能证明……可靠的知识库检索』"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#11",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 11,
+              "level": 1,
+              "text_sha1": "e8229d01c089",
+              "note": "只列出面试题『为什么检索出来的片段可能不相关』，没有答案"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#21",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 21,
+              "level": 0,
+              "text_sha1": "06687889251d",
+              "note": "讲时间分配和算法准备"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#23",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 23,
+              "level": 1,
+              "text_sha1": "aa6501d7cdb3",
+              "note": "提到『RAG 基础流程 已经完成最简原型 / 检索效果优化 需要继续做』，是现状判断而非流程与不足的说明"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#8",
+          "新建 文本文档.txt#9"
+        ]
+      ],
+      "pending_review": [
+        {
+          "chunk_id": "新建 文本文档.txt#14",
+          "level": 1,
+          "note": "展示项目目标中『读取切分→检索→调用模型→展示引用』，仅间接对应现有流程；原 I2 意图只有 level=1，未计入 Recall",
+          "decision": "计入 reviewed，不计入任何意图"
+        }
+      ],
+      "overlap_reason": "流程箭头链的末尾两段（检索相关片段 -> 交给大模型 -> 生成回答）在两段中重复；#8 是流程前半 + 完整箭头链，#9 是流程尾部 + 不足判断"
+    },
+    "Q06": {
+      "id": "Q06",
+      "question": "RAG 项目从基础原型到完整应用，计划分为哪些升级版本？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "V1–V6 版本计划及每个版本的目标",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#9",
+            "新建 文本文档.txt#10",
+            "新建 文本文档.txt#11",
+            "新建 文本文档.txt#8",
+            "新建 文本文档.txt#23",
+            "新建 文本文档.txt#25"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#9",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 9,
+              "level": 2,
+              "text_sha1": "66bd0c0ddf21",
+              "note": "『接下来分层升级』表头，并给出 V1 已完成 / V2 优化检索"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#10",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 10,
+              "level": 2,
+              "text_sha1": "c556051805ea",
+              "note": "V3 文档来源与评测、V4 向量检索与 Embedding、V5 多文档与前端、V6 测试日志部署"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#11",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 11,
+              "level": 1,
+              "text_sha1": "e8229d01c089",
+              "note": "说明先做 V2/V3，后面是面试题清单，部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#8",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 8,
+              "level": 1,
+              "text_sha1": "a093d53a2d4b",
+              "note": "讲已完成的『最简版 RAG 流程』，对应 V1 的现状描述"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#23",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 23,
+              "level": 1,
+              "text_sha1": "aa6501d7cdb3",
+              "note": "『RAG 基础流程 已最简原型 / 检索效果优化 需要继续做』，与 V2 目标对应但无版本编号"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#25",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 25,
+              "level": 0,
+              "text_sha1": "cfbae7085cb3",
+              "note": "讲三个并行主线与任务，没有版本计划"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#9",
+          "新建 文本文档.txt#10"
+        ]
+      ],
+      "overlap_reason": "版本表被切断：overlap 30 字里包含 V3 整行（“加入文档来源、片段引用、基本评测”），V3 在两段中各出现一次",
+      "pending_review": [
+        {
+          "chunk_id": "新建 文本文档.txt#11",
+          "filename": "新建 文本文档.txt",
+          "chunk_index": 11,
+          "level": 1,
+          "text_sha1": "e8229d01c089",
+          "note": "面试问题清单，与版本路线无关。虽然它与 #10 相邻，但相邻片段不等于可合并；只有重叠内容本身是相关证据时才合并，本段并未放进任何重叠组",
+          "decision": "按 A 口径不计入得分：该片段的相关内容只是与主片段重合的 overlap 部分，不是独立的新内容"
+        }
+      ]
+    },
+    "Q07": {
+      "id": "Q07",
+      "question": "一个可以用于展示和求职的个人知识库问答系统，应该具备哪些功能？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "展示型个人知识库问答系统应具备的功能清单",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#14",
+            "新建 文本文档.txt#15",
+            "新建 文本文档.txt#10",
+            "新建 文本文档.txt#13"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#14",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 14,
+              "level": 2,
+              "text_sha1": "1221dbe07c08",
+              "note": "『基于大模型的个人知识库问答系统：可以逐步实现上传 TXT/Markdown、自动读取切分、检索相关片段、调用大模型、展示引用原文、提示无依据问题、保存问答记录、Web 界面……』"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#15",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 15,
+              "level": 2,
+              "text_sha1": "ec44fed9a5cc",
+              "note": "『最后需要准备四项成果：代码仓库、README、演示材料、项目讲解稿』及质量要求"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#10",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 10,
+              "level": 1,
+              "text_sha1": "c556051805ea",
+              "note": "RAG 版本升级表（V5/V6 含前端、部署），与『应该是完整可展示项目』目标一致，部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#13",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 13,
+              "level": 1,
+              "text_sha1": "1389be4c69b4",
+              "note": "『阶段五：完成一个可以展示的项目』开头，部分相关"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#14",
+          "新建 文本文档.txt#15"
+        ]
+      ],
+      "overlap_reason": "“第一阶段项目建议定位”那段文字在 #14 结尾 / #15 开头重复出现"
+    },
+    "Q08": {
+      "id": "Q08",
+      "question": "AI 应用开发项目需要补充哪些数据库和工程化能力？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "数据库（SQL、增删改查、表结构、SQLite、PostgreSQL）与工程化（Git、依赖、环境变量、日志、测试）清单",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#12",
+            "新建 文本文档.txt#13",
+            "新建 文本文档.txt#3",
+            "新建 文本文档.txt#19",
+            "新建 文本文档.txt#23",
+            "knowledge.txt#1"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#12",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 12,
+              "level": 2,
+              "text_sha1": "474589b6e60a",
+              "note": "『阶段四：补数据库和工程化能力』，列出 SQL 基础、增删改查、表结构、SQLite、PostgreSQL、Git、依赖管理"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#13",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 13,
+              "level": 2,
+              "text_sha1": "1389be4c69b4",
+              "note": "清单主体：环境变量管理、日志与异常排查、基础自动化测试，以及密钥安全提醒"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#3",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 3,
+              "level": 1,
+              "text_sha1": "70fc836fa40b",
+              "note": "路线图里一行『数据库与工程化：SQL、SQLite/PostgreSQL、日志、配置管理、Git』，只是摘要"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#19",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 19,
+              "level": 1,
+              "note": "只提到『数据库』一词（作为技能项），部分相关",
+              "text_sha1": "4233d242b161"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#23",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 23,
+              "level": 1,
+              "text_sha1": "aa6501d7cdb3",
+              "note": "能力自评表：数据库/工程化『需要学习』，部分相关"
+            },
+            {
+              "chunk_id": "knowledge.txt#1",
+              "filename": "knowledge.txt",
+              "chunk_index": 1,
+              "level": 0,
+              "text_sha1": "060366709a30",
+              "note": "只提到 Pydantic/RAG，未涉及数据库与工程化"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#12",
+          "新建 文本文档.txt#13"
+        ]
+      ],
+      "intent_check": "题目只问“需要补充哪些数据库和工程化能力”，原文同一清单（#12 + #13）同时覆盖数据库与工程化，按 A 口径判定为一个要点"
+    },
+    "Q09": {
+      "id": "Q09",
+      "question": "目前项目已经具备哪些能力，还有哪些方面需要继续完善？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "已完成能力与待完善事项的现状表",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#23",
+            "新建 文本文档.txt#24",
+            "新建 文本文档.txt#22",
+            "新建 文本文档.txt#25",
+            "knowledge.txt#2"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#23",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 23,
+              "level": 2,
+              "text_sha1": "aa6501d7cdb3",
+              "note": "『能力 / 当前判断』表：大模型 API 已跑通、FastAPI 可运行、RAG 最简原型、检索优化待做、数据库待学、工程化待完善、项目展示未完成……"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#24",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 24,
+              "level": 1,
+              "text_sha1": "48977ca1c325",
+              "note": "表尾结论（尚未具备实习竞争力）和常见错误提醒，部分相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#22",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 22,
+              "level": 1,
+              "text_sha1": "29b4c92b1e86",
+              "note": "讲日常时间模板和『每天留下可验证进展』，与现状判断弱相关"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#25",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 25,
+              "level": 1,
+              "text_sha1": "cfbae7085cb3",
+              "note": "并行主线里『检查现有 app.py、把 RAG 接入 FastAPI』，部分相关"
+            },
+            {
+              "chunk_id": "knowledge.txt#2",
+              "filename": "knowledge.txt",
+              "chunk_index": 2,
+              "level": 1,
+              "text_sha1": "47ad4b86b7bd",
+              "note": "结尾『项目目前以学习和实习准备为目的，优先保证功能真实可用，再逐步完善工程质量』，部分相关"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [],
+      "intent_check": "题目包含“已经具备哪些能力”和“哪些方面需要继续完善”两个问句，但原文在同一张“能力 / 当前判断”表里成对给出（#23），并延伸一句话解释（#24）。按 A 口径判定为一个要点，已确认不拆"
+    },
+    "Q10": {
+      "id": "Q10",
+      "question": "如果每天学习 4 到 6 小时，应该如何安排学习时间？",
+      "intents": [
+        {
+          "intent_id": "I1",
+          "description": "每天 4—6 小时的日常时间分配模板（1 小时 Python + 2 小时项目 + 1 小时测试 + 30 分钟笔记 + 30 分钟岗位）",
+          "reviewed_chunks": [
+            "新建 文本文档.txt#21",
+            "新建 文本文档.txt#22",
+            "新建 文本文档.txt#16",
+            "新建 文本文档.txt#20",
+            "新建 文本文档.txt#23"
+          ],
+          "chunks": [
+            {
+              "chunk_id": "新建 文本文档.txt#21",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 21,
+              "level": 2,
+              "text_sha1": "06687889251d",
+              "note": "『五、如果每天学习 4—6 小时，怎么分配？』并给出 1 小时/2 小时/1 小时/30 分钟的时间表"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#22",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 22,
+              "level": 2,
+              "text_sha1": "29b4c92b1e86",
+              "note": "时间表剩余部分和『重点不是每天机械完成……』的说明"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#16",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 16,
+              "level": 0,
+              "text_sha1": "4d2b8c19b82e",
+              "note": "讲找实习的时间节点（现在—2 周等），不是每日时间分配"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#20",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 20,
+              "level": 0,
+              "note": "讲暂时不用学的技术",
+              "text_sha1": "212e374ab524"
+            },
+            {
+              "chunk_id": "新建 文本文档.txt#23",
+              "filename": "新建 文本文档.txt",
+              "chunk_index": 23,
+              "level": 0,
+              "text_sha1": "aa6501d7cdb3",
+              "note": "讲现状评估表"
+            }
+          ]
+        }
+      ],
+      "overlap_groups": [
+        [
+          "新建 文本文档.txt#21",
+          "新建 文本文档.txt#22"
+        ]
+      ],
+      "overlap_reason": "4—6 小时时间表的后半行（1 小时测试调试、30 分钟笔记、30 分钟岗位）在两段中重复",
+      "intent_check": "单个时间表问题，一个要点"
+    }
+  },
+  "label_gap_notes": {
+    "_说明": "两种方法并集 Top-5 中出现、但复核时未纳入标注池的片段。为避免'是否故意漏看负例'的质疑，逐条说明未标注原因（原文可用 inspect_retrieval_cases.py 直接阅读）。",
+    "Q03": {
+      "新建 文本文档.txt#0": "文章开头，讲宏观规划与现状，没有 Python 知识点",
+      "新建 文本文档.txt#16": "讲找实习的时间安排",
+      "新建 文本文档.txt#19": "一句话列出基础面试范围（Python/HTTP/数据库/Git/RAG 基础），不是 Python 知识清单",
+      "新建 文本文档.txt#20": "讲暂时不用学的技术",
+      "新建 文本文档.txt#21": "讲每日时间分配与算法准备",
+      "新建 文本文档.txt#25": "讲三个并行主线",
+      "新建 文本文档.txt#77": "日志回显，内容是 knowledge.txt 片段",
+      "新建 文本文档.txt#78": "日志回显，内容是 knowledge.txt 片段",
+      "knowledge.txt#1": "项目说明，提到在学习 Python，但没有知识清单",
+      "新建 文本文档.txt#4": "已标 L2，属于标注内"
+    },
+    "Q05": {
+      "新建 文本文档.txt#6": "阶段二 API 学习清单，仅出现'当前 RAG 项目'一词",
+      "新建 文本文档.txt#74": "实践记录，仅有一句'当前字符匹配仍然只是教学版检索方案'，没有描述流程，单独无法回答两问中任何一问",
+      "新建 文本文档.txt#77": "日志回显",
+      "新建 文本文档.txt#4": "阶段一说明与宏观路线，未涉及 RAG 流程"
+    },
+    "Q04": {
+      "新建 文本文档.txt#0": "宏观规划",
+      "新建 文本文档.txt#25": "并行主线",
+      "新建 文本文档.txt#46": "日志回显",
+      "新建 文本文档.txt#78": "日志回显",
+      "新建 文本文档.txt#3": "第六/七阶段",
+      "新建 文本文档.txt#51": "下一步任务说明",
+      "新建 文本文档.txt#6": "已标 L2，属于标注内",
+      "新建 文本文档.txt#7": "已标 L2，属于标注内；与 #6 内容互补（#6 是清单开头，#7 是清单主体）",
+      "新建 文本文档.txt#12": "讲数据库与工程化"
+    },
+    "Q02": {
+      "新建 文本文档.txt#23": "Q09 的 L2 片段，描述现状能力表，不对应 Q02 的阶段规划"
+    },
+    "Q01": {
+      "新建 文本文档.txt#6": "仅出现'围绕当前 RAG 项目补基础'一词，讲 Python/API 学习，不是 RAG 定义",
+      "新建 文本文档.txt#73": "命令行回显（python -c ... retrieve_chunks 检索验证命令），不含 RAG 定义",
+      "新建 文本文档.txt#79": "对运行结果的点评，讨论检索命中情况，不含 RAG 定义"
+    },
+    "Q08": {
+      "新建 文本文档.txt#2": "路线图第②项（API 与 Web 后端）与 RAG 项目完善，不含数据库/工程化清单",
+      "新建 文本文档.txt#8": "阶段二 API 验收标准（接口示例），属后端接口内容",
+      "新建 文本文档.txt#7": "阶段二 API 学习清单（HTTP/JSON/路由，末尾含'基本日志记录'一句）"
+    }
+  },
+  "gate_rule": {
+    "level": "A（宽松）",
+    "rule": "level=2 的标准是包含该要点的关键部分，而不是必须一段单独给出完整答案。",
+    "why": "文档本身被每 200 字硬切、相邻段重叠 30 字，任何要求“一段完整回答”的口径都会把本来相关的内容判成不相关。选 A 是为了让标注衡量“检索有没有把正确内容带出来”，而不是惩罚切分方式。"
+  },
+  "overlap_rule": "同一重叠组只保留排名最高的片段作为该要点的代表；其余片段标记为重叠冗余，不重复计为有效答案。只有在“重叠内容本身就是相关证据”时才把相邻片段放进同一个重叠组。",
+  "revision_note": "2026-11-16 第二轮：按 A 口径（关键部分即 L2）修订；Q01 knowledge#2 降为 L1；Q02 #3 升为 L2；补充重叠组合法性说明、单要点确认、相邻非重叠反例。"
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "Q01",
+    "question": "RAG 的基本思路是什么？",
+    "relevant_chunks": [
+      {
+        "filename": "knowledge.txt",
+        "chunk_index": 1
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "目前从零准备 AI 应用开发实习，整体需要经历哪些阶段？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 1
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 2
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "学习 Python 基础时，需要掌握哪些核心知识？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 5
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 6
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "开发 FastAPI 后端服务，需要掌握哪些 HTTP 和接口相关知识？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 7
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 8
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "当前 RAG 项目的基础流程是什么？现有检索方式有什么不足？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 9
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "RAG 项目从基础原型到完整应用，计划分为哪些升级版本？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 9
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 10
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "一个可以用于展示和求职的个人知识库问答系统，应该具备哪些功能？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 14
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "AI 应用开发项目需要补充哪些数据库和工程化能力？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 12
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 13
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "目前项目已经具备哪些能力，还有哪些方面需要继续完善？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 23
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 24
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "如果每天学习 4 到 6 小时，应该如何安排学习时间？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 22
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 23
+      }
+    ]
+  }
+]

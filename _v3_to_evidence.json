@@ -1,0 +1,338 @@
+{
+ "Q01": [
+  {
+   "intent_id": "I1",
+   "description": "RAG 的定义：先检索外部文档相关内容，再交给大模型结合检索结果生成回答",
+   "chunks": [
+    {
+     "chunk": "knowledge.txt#5",
+     "evidence": "E-KN-94439e95",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#85",
+     "evidence": "E-WG-627d6364",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#16",
+     "evidence": "E-WG-ee284102",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#76",
+     "evidence": "E-WG-67570d68",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#3",
+     "evidence": "E-WG-f3e2bcf6",
+     "level": 0
+    },
+    {
+     "chunk": "新建 文本文档.txt#4",
+     "evidence": "E-WG-3061936a",
+     "level": 0
+    },
+    {
+     "chunk": "新建 文本文档.txt#116",
+     "evidence": "E-WG-052b773d",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "Q02": [
+  {
+   "intent_id": "I1",
+   "description": "总路线图：7 个阶段及交付成果",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#4",
+     "evidence": "E-WG-3061936a",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#3",
+     "evidence": "E-WG-f3e2bcf6",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#6",
+     "evidence": "E-WG-bfdb2b98",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#1",
+     "evidence": "E-WG-54e2c1ba",
+     "level": 0
+    },
+    {
+     "chunk": "新建 文本文档.txt#5",
+     "evidence": "E-WG-43b578ba",
+     "level": 0
+    },
+    {
+     "chunk": "新建 文本文档.txt#11",
+     "evidence": "E-WG-521cbd5a",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "intent_id": "I2",
+   "description": "时间安排（2027 年 1 月前 + 按周时间表）",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#26",
+     "evidence": "E-WG-7bb7428d",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#27",
+     "evidence": "E-WG-5015a7be",
+     "level": 1
+    }
+   ]
+  }
+ ],
+ "Q03": [
+  {
+   "intent_id": "I1",
+   "description": "Python 基础知识清单与能力标准",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#8",
+     "evidence": "E-WG-3ef59f19",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#6",
+     "evidence": "E-WG-bfdb2b98",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#7",
+     "evidence": "E-WG-65b62ae0",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#9",
+     "evidence": "E-WG-5049df9a",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#10",
+     "evidence": "E-WG-02d14ede",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#20",
+     "evidence": "E-WG-4d275eea",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "Q04": [
+  {
+   "intent_id": "I1",
+   "description": "阶段二清单：HTTP、JSON、路由、校验、状态码、FastAPI/Pydantic、异常超时、日志、接口测试",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#13",
+     "evidence": "E-WG-095014d6",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#11",
+     "evidence": "E-WG-521cbd5a",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#12",
+     "evidence": "E-WG-fd61f319",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#14",
+     "evidence": "E-WG-8506e3aa",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#20",
+     "evidence": "E-WG-4d275eea",
+     "level": 0
+    },
+    {
+     "chunk": "新建 文本文档.txt#37",
+     "evidence": "E-WG-065eddda",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "Q05": [
+  {
+   "intent_id": "I1",
+   "description": "基础流程（箭头链）与字符匹配检索的不足",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#16",
+     "evidence": "E-WG-ee284102",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#9",
+     "evidence": "E-WG-5049df9a",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#23",
+     "evidence": "E-WG-7feba961",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#6",
+     "evidence": "E-WG-bfdb2b98",
+     "level": 1
+    }
+   ]
+  }
+ ],
+ "Q06": [
+  {
+   "intent_id": "I1",
+   "description": "V1–V6 版本计划",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#18",
+     "evidence": "E-WG-03bad8b9",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#17",
+     "evidence": "E-WG-e651cbd4",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#23",
+     "evidence": "E-WG-7feba961",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#0",
+     "evidence": "E-WG-60eefd1d",
+     "level": 0
+    },
+    {
+     "chunk": "新建 文本文档.txt#3",
+     "evidence": "E-WG-f3e2bcf6",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "Q07": [
+  {
+   "intent_id": "I1",
+   "description": "展示型个人知识库问答系统的功能清单与成果",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#24",
+     "evidence": "E-WG-4c93830c",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#25",
+     "evidence": "E-WG-119676a6",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#23",
+     "evidence": "E-WG-7feba961",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#20",
+     "evidence": "E-WG-4d275eea",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "Q08": [
+  {
+   "intent_id": "I1",
+   "description": "数据库（SQL、增删改查、表结构、SQLite/PostgreSQL）与工程化（Git、依赖、环境变量、日志、测试）",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#20",
+     "evidence": "E-WG-4d275eea",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#21",
+     "evidence": "E-WG-90434864",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#22",
+     "evidence": "E-WG-cc1e63c1",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#4",
+     "evidence": "E-WG-3061936a",
+     "level": 1
+    }
+   ]
+  }
+ ],
+ "Q09": [
+  {
+   "intent_id": "I1",
+   "description": "现状评估表及下一步",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#31",
+     "evidence": "E-WG-77c36083",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#32",
+     "evidence": "E-WG-2fb0cb22",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#5",
+     "evidence": "E-WG-43b578ba",
+     "level": 1
+    },
+    {
+     "chunk": "新建 文本文档.txt#75",
+     "evidence": "E-WG-b22436fb",
+     "level": 0
+    }
+   ]
+  }
+ ],
+ "Q10": [
+  {
+   "intent_id": "I1",
+   "description": "每日时间分配模板",
+   "chunks": [
+    {
+     "chunk": "新建 文本文档.txt#30",
+     "evidence": "E-WG-02a2ab2a",
+     "level": 2
+    },
+    {
+     "chunk": "新建 文本文档.txt#29",
+     "evidence": "E-WG-5fc6eb0f",
+     "level": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "chunk200|keyword": {
+    "hit": 0.8,
+    "prec": 0.26666666666666666,
+    "rec": 0.75,
+    "mrr": 0.7333333333333333
+  },
+  "chunk200|embedding": {
+    "hit": 0.8,
+    "prec": 0.26666666666666666,
+    "rec": 0.75,
+    "mrr": 0.7
+  },
+  "paragraph|keyword": {
+    "hit": 0.0,
+    "prec": 0.0,
+    "rec": 0.0,
+    "mrr": 0.0
+  },
+  "paragraph|embedding": {
+    "hit": 0.6,
+    "prec": 0.19999999999999998,
+    "rec": 0.6,
+    "mrr": 0.5
+  }
+}

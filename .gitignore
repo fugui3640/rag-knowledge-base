@@ -1,0 +1,31 @@
+# 环境与密钥
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物
+logs/
+*.log
+.pytest_cache/
+
+# 备份与临时调试
+_backup_*/
+_exctest.py
+_pdf.py
+_pdf3.py
+_shot_harness.png
+
+# 个人信息（简历等，不进仓库）
+*简历*
+作者-*
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

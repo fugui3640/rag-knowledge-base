@@ -1,0 +1,330 @@
+[
+  {
+    "id": "Q01",
+    "question": "RAG 的基本思路是什么？",
+    "relevant_chunks": [
+      {
+        "filename": "knowledge.txt",
+        "chunk_index": 2
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "目前从零准备 AI 应用开发实习，整体需要经历哪些阶段？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 1
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 2
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "学习 Python 基础时，需要掌握哪些核心知识？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 5
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "开发 FastAPI 后端服务，需要掌握哪些 HTTP 和接口相关知识？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 7
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "当前 RAG 项目的基础流程是什么？现有检索方式有什么不足？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 9
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "RAG 项目从基础原型到完整应用，计划分为哪些升级版本？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 11
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "一个可以用于展示和求职的个人知识库问答系统，应该具备哪些功能？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 15
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "AI 应用开发项目需要补充哪些数据库和工程化能力？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 14
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "目前项目已经具备哪些能力，还有哪些方面需要继续完善？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 25
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "如果每天学习 4 到 6 小时，应该如何安排学习时间？",
+    "relevant_chunks": [
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 23
+      },
+      {
+        "filename": "新建 文本文档.txt",
+        "chunk_index": 24
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "从现在到拿到实习，整个学习路线一共分为几个阶段？",
+    "type": "数字型",
+    "section": "一、总路线图",
+    "expected_answer_evidence": [
+      "WG-000284"
+    ],
+    "related_to": [
+      "Q02"
+    ],
+    "note": "与 Q02 测同一知识点，问法不同；评测时注意重复计分"
+  },
+  {
+    "id": "Q12",
+    "question": "学习路线的第一个阶段主要学什么？",
+    "type": "事实型",
+    "section": "一、总路线图",
+    "expected_answer_evidence": [
+      "WG-000284",
+      "WG-000748"
+    ],
+    "related_to": [
+      "Q02"
+    ],
+    "note": "与 Q02 测同一知识点，问法不同；评测时注意重复计分"
+  },
+  {
+    "id": "Q13",
+    "question": "补齐 Python 基础这一阶段的目标是什么？",
+    "type": "事实型",
+    "section": "二、每个阶段具体要做什么",
+    "expected_answer_evidence": [
+      "WG-000748"
+    ],
+    "note": "目标原文：不是成为Python高手，而是能看懂、修改和调试自己项目里的代码"
+  },
+  {
+    "id": "Q14",
+    "question": "怎么判断自己算学完 Python 基础了？",
+    "type": "清单型",
+    "section": "阶段一 · 怎样算完成",
+    "expected_answer_evidence": [
+      "WG-000989"
+    ],
+    "note": "验收标准段，单段可回答"
+  },
+  {
+    "id": "Q15",
+    "question": "掌握 API 和后端开发需要学习哪些内容？",
+    "type": "清单型",
+    "section": "阶段二：掌握 API 和后端开发",
+    "expected_answer_evidence": [
+      "WG-001166"
+    ],
+    "related_to": [
+      "Q04"
+    ],
+    "note": "与 Q04 测同一知识点，问法不同；评测时注意重复计分"
+  },
+  {
+    "id": "Q16",
+    "question": "学完后端服务，应该能写出哪些接口？",
+    "type": "清单型",
+    "section": "阶段二 · 怎样算完成",
+    "expected_answer_evidence": [
+      "WG-001316"
+    ],
+    "note": "接口验收示例段"
+  },
+  {
+    "id": "Q17",
+    "question": "第一个可以展示的项目应该做成什么？",
+    "type": "事实型",
+    "section": "阶段五：完成一个可以展示的项目",
+    "expected_answer_evidence": [
+      "WG-002329"
+    ],
+    "note": "项目定位：基于大模型的个人知识库问答系统"
+  },
+  {
+    "id": "Q18",
+    "question": "找实习需要准备哪些成果材料？",
+    "type": "清单型",
+    "section": "阶段五 · 四项成果",
+    "expected_answer_evidence": [
+      "WG-002574"
+    ],
+    "related_to": [
+      "Q07"
+    ],
+    "note": "与 Q07 测同一知识点，问法不同；评测时注意重复计分"
+  },
+  {
+    "id": "Q19",
+    "question": "什么时候开始准备找实习比较合适？",
+    "type": "时间型",
+    "section": "三、什么时候开始准备找实习",
+    "expected_answer_evidence": [
+      "WG-000026"
+    ],
+    "note": "目标时间 2027 年 1 月前 + 时间阶段表"
+  },
+  {
+    "id": "Q20",
+    "question": "求职准备需要做哪些事情？",
+    "type": "清单型",
+    "section": "求职准备五件事",
+    "expected_answer_evidence": [
+      "WG-003135"
+    ],
+    "note": "简历、岗位研究、项目讲解、基础面试、投递复盘"
+  },
+  {
+    "id": "Q21",
+    "question": "现在有哪些内容是可以先不用学的？",
+    "type": "清单型",
+    "section": "四、哪些东西暂时不用学？",
+    "expected_answer_evidence": [
+      "WG-003355"
+    ],
+    "note": "清单段"
+  },
+  {
+    "id": "Q22",
+    "question": "现阶段为什么要避免同时学太多方向？",
+    "type": "事实型",
+    "section": "四、哪些东西暂时不用学？",
+    "expected_answer_evidence": [
+      "WG-003355"
+    ],
+    "note": "原文：最需要防止的不是学得太少，而是同时铺开太多路线"
+  },
+  {
+    "id": "Q23",
+    "question": "目前在哪些能力上还需要继续加强？",
+    "type": "清单型",
+    "section": "六、你目前处于什么位置？",
+    "expected_answer_evidence": [
+      "WG-003920"
+    ],
+    "related_to": [
+      "Q09"
+    ],
+    "note": "与 Q09 测同一知识点，问法不同；评测时注意重复计分"
+  },
+  {
+    "id": "Q24",
+    "question": "接下来的工作分为哪几条主线？",
+    "type": "清单型",
+    "section": "七、接下来我们具体怎么执行？",
+    "expected_answer_evidence": [
+      "WG-004237"
+    ],
+    "note": "主线 A 项目开发 / B 基础学习 / C 实习准备"
+  },
+  {
+    "id": "Q25",
+    "question": "三条主线之间应该怎么分配精力？",
+    "type": "事实型",
+    "section": "七 · 精力分配",
+    "expected_answer_evidence": [
+      "WG-004420"
+    ],
+    "note": "目前以项目为主、基础学习为辅，同时尽早启动岗位研究"
+  },
+  {
+    "id": "Q26",
+    "question": "这个项目目前用到了哪些技术？",
+    "type": "清单型",
+    "section": "knowledge.txt · 已完成内容",
+    "expected_answer_evidence": [
+      "KN-000075",
+      "KN-000036"
+    ],
+    "note": "knowledge.txt 中列出 Python/DeepSeek/FastAPI/Swagger/Pydantic，需多段（多意图）"
+  },
+  {
+    "id": "Q27",
+    "question": "项目对用户问题的长度有什么限制？",
+    "type": "事实型",
+    "section": "knowledge.txt · Pydantic 校验",
+    "expected_answer_evidence": [
+      "KN-000075"
+    ],
+    "note": "允许长度 1 到 2000 个字符"
+  },
+  {
+    "id": "Q28",
+    "question": "写代码时怎么处理 API Key 比较安全？",
+    "type": "事实型",
+    "section": "阶段四 · 特别提醒",
+    "expected_answer_evidence": [
+      "WG-002287"
+    ],
+    "note": "不要把 Key 硬编码，也不要上传到公开仓库"
+  },
+  {
+    "id": "Q29",
+    "question": "项目的面试讲解需要准备到什么程度？",
+    "type": "事实型",
+    "section": "阶段五 · 四项成果",
+    "expected_answer_evidence": [
+      "WG-002574"
+    ],
+    "related_to": [
+      "Q07"
+    ],
+    "note": "与 Q07 测同一知识点，问法不同；评测时注意重复计分"
+  },
+  {
+    "id": "Q30",
+    "question": "面试时应该能独立回答哪些问题？",
+    "type": "清单型",
+    "section": "阶段三 · 面试问题清单",
+    "expected_answer_evidence": [
+      "WG-001870"
+    ],
+    "note": "为什么需要RAG、为什么要切分、如何减少胡编乱造等"
+  }
+]
